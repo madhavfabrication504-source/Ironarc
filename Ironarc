@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iron Arc Welding | Anjar Gujarat</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; background:#f5f5f5; color:#222;}
+    header {background:#111; color:#fff; padding:20px; text-align:center;}
+    section {padding:20px; max-width:1000px; margin:auto;}
+    .card {background:#fff; padding:20px; margin:15px 0; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1);}    
+    h2 {color:#d35400;}
+    footer {background:#111; color:#fff; text-align:center; padding:15px;}
+    .btn {display:inline-block; background:#d35400; color:#fff; padding:10px 16px; text-decoration:none; border-radius:6px; margin-right:10px;}
+    .lang {font-size:14px; color:#555;}
+  </style>
+</head>
+<body><header>
+  <h1>Iron Arc Welding</h1>
+  <p class="lang">मजबूत • વિશ્વસનીય • Professional Welding Service</p>
+</header><section>
+  <div class="card">
+    <h2>About Us / हमारे बारे में / અમારા વિશે</h2>
+    <p>We provide strong and reliable <b>Iron Arc Welding</b> services.<br>
+    हम Iron Arc Welding में अनुभवी और भरोसेमंद काम करते हैं।<br>
+    અમે મજબૂત અને ટકાઉ Iron Arc Welding સેવા આપીએ છીએ.</p>
+  </div>  <div class="card">
+    <h2>Our Services / हमारी सेवाएं / અમારી સેવાઓ</h2>
+    <ul>
+      <li>Iron Arc Welding</li>
+      <li>Structure Welding</li>
+      <li>Gate & Grill Welding</li>
+      <li>Repair & Maintenance</li>
+    </ul>
+  </div>  <div class="card">
+    <h2>What is Iron Arc Welding? / Iron Arc Welding क्या है?</h2>
+    <p>Iron Arc Welding is a process of joining iron using electric arc.<br>
+    Iron Arc Welding में बिजली की आर्क से लोहे को जोड़ा जाता है.<br>
+    Iron Arc Welding એ ઇલેક્ટ્રિક આર્ક વડે લોખંડ જોડવાની પ્રક્રિયા છે.</p>
+  </div>  <div class="card">
+    <h2>Contact Us / संपर्क करें / સંપર્ક કરો</h2>
+    <p>📞 Mobile: <b>9638468524</b></p>
+    <p>📍 Location: <b>Anjar, Gujarat</b></p>
+    <a href="tel:9638468524" class="btn">Call Now</a>
+    <a href="https://wa.me/919638468524" class="btn">WhatsApp</a>
+  </div>
+</section><footer>
+  <p>© 2026 Iron Arc Welding | Anjar, Gujarat</p>
+</footer></body>
+</html>
